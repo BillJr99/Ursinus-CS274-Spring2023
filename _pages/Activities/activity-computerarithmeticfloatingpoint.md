@@ -22,7 +22,7 @@ info:
         - "For a binary value, every value except for 0 must have what value in the one's place when normalized?"
         
     - model: |
-        <a title="Vectorization:  Stannered, CC BY-SA 3.0 &lt;http://creativecommons.org/licenses/by-sa/3.0/&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Float_example.svg"><img width="512" alt="Float example" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Float_example.svg/512px-Float_example.svg.png"></a>    
+        <a title="Vectorization:  Stannered, CC BY-SA 3.0 &lt;http://creativecommons.org/licenses/by-sa/3.0/&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Float_example.svg"><img width="512" alt="Float example" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Float_example.svg/1280px-Float_example.svg.png"></a>    
       title: Single Precision Floating Point Standard
       questions:
         - "Write 0.5 in binary by writing it in the form <code>1.xxx * 2^yyy</code>.  What is the exponent and the mantissa?"
@@ -33,7 +33,7 @@ info:
         - "Using only integer MIPS instructions, write an instruction to compare two MIPS floating point values.  Hint - you only need one line of code!  What does this tell you about the floating point standard?  Another hint - this has something to do with the normalization of the exponent by converting all exponents to positive values."
         - "Why isn't the initial 1 in the <code>1.xxx</code> field encoded in the bits of an IEEE floating point number?  What is the benefit of this?"
       embed: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/FloatingPointStandard?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe> 
+        (the embedded Repl.it example is no longer available)
         
     - model: |
         <div align="center">
@@ -73,7 +73,7 @@ info:
       title: IEEE 754 Floating Point Standard
     - link: https://www.doc.ic.ac.uk/~eedwards/compsys/float/
       title: Floating Point Arithmetic Examples
-    - link: https://www.itu.dk/~sestoft/bachelor/IEEE754_article.pdf
+    - link: https://web.archive.org/web/20170706053501/http://www.itu.dk/~sestoft/bachelor/IEEE754_article.pdf
       title: "What Every Computer Scientist Should Know about Floating Point"
 
 tags:

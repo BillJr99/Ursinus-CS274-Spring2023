@@ -17,7 +17,7 @@ info:
 
   models:
     - model: |
-        <a title="Pradana Aumars (talk · contribs), CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Simplified_NOT_gate_circuit_using_transistor.svg"><img width="256" alt="Simplified NOT gate circuit using transistor" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Simplified_NOT_gate_circuit_using_transistor.svg/256px-Simplified_NOT_gate_circuit_using_transistor.svg.png"></a>
+        <a title="Pradana Aumars (talk · contribs), CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Simplified_NOT_gate_circuit_using_transistor.svg"><img width="256" alt="Simplified NOT gate circuit using transistor" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Simplified_NOT_gate_circuit_using_transistor.svg/1280px-Simplified_NOT_gate_circuit_using_transistor.svg.png"></a>
       title: Transistor-based Logic Gates
       questions:
         - "The source current flows through the 10 kilo-ohm resistor (R_1) at the top of the figure.  If current is applied to the transistor (T) at point A, the gate will close and the current will be allowed to pass to ground.  Otherwise, the gate will be open and the current will be forced to flow to the output (S).  If A is high, what is the output on S?  What is the output on S if A is low?" 
@@ -81,7 +81,7 @@ info:
         - "How can we cause an SR Latch to set when a series of conditions occur: for example, to unlock our door when it is warm and not raining outside?"
 
     - model: |
-        <a title="Own work based on:NE555 astable.png, CC BY-SA 3.0 &lt;http://creativecommons.org/licenses/by-sa/3.0/&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:555_esquema.png"><img width="512" alt="555 esquema" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/555_esquema.png/512px-555_esquema.png"></a>
+        <a title="Own work based on:NE555 astable.png, CC BY-SA 3.0 &lt;http://creativecommons.org/licenses/by-sa/3.0/&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:555_esquema.png"><img width="512" alt="555 esquema" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/555_esquema.png/1280px-555_esquema.png"></a>
         <br>
         <iframe width="560" height="315" src="https://www.youtube.com/embed/kRlSFm519Bo" title="YouTube video player" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       title: The 555 Timer
